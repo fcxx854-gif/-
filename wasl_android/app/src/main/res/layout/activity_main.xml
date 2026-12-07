@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#090E17">
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- زر عائم صغير لتغيير رابط المنفذ في أي وقت -->
+    <Button
+        android:id="@+id/btnChangeUrl"
+        android:layout_width="wrap_content"
+        android:layout_height="38dp"
+        android:layout_gravity="top|start"
+        android:layout_margin="10dp"
+        android:backgroundTint="#1E293B"
+        android:textColor="#60A5FA"
+        android:textSize="12sp"
+        android:text="⚙️ تغيير الرابط"
+        android:alpha="0.88" />
+</FrameLayout>
